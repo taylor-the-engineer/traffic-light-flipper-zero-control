@@ -1,4 +1,4 @@
-// Stop Light: runs a 433.92 MHz remote-controlled stop light.
+// Stoplight: runs a 433.92 MHz remote-controlled stoplight lamp.
 // Each code toggles one light, so all lights must be off when the app starts.
 
 #include <furi.h>
@@ -8,7 +8,7 @@
 #include <lib/subghz/devices/devices.h>
 #include <lib/toolbox/level_duration.h>
 
-#define TAG "StopLight"
+#define TAG "Stoplight"
 
 // ---- Settings ----
 
@@ -258,7 +258,7 @@ static void draw_callback(Canvas* canvas, void* context) {
 
     canvas_clear(canvas);
 
-    // Stop light, red at the top. A filled circle is lit.
+    // Stoplight, red at the top. A filled circle is lit.
     canvas_draw_rframe(canvas, 0, 0, 24, 64, 4);
     static const Lamp rows[LampCount] = {LampRed, LampYellow, LampGreen};
     for(int i = 0; i < LampCount; i++) {
